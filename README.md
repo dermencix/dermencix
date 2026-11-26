@@ -10,6 +10,7 @@ I build practical systems that connect analytical models to operational decision
 
 ## Selected work
 
+- **[Seçim Atlası](https://github.com/dermencix/secim-atlasi)** - interactive map of official Turkish election results from 1923 to today, down to about 50,000 neighbourhoods: ballot-box data from the election council's open-data API, archive PDFs and statistical tables, linked to one set of boundaries and validated by 243 automated checks; swipe comparison, time playback, provenance for every number, analyst downloads and offline use ([live site](https://secim-atlasi.enes-dermenci3.workers.dev)).
 - **[AI Import & Inventory Planning](https://github.com/dermencix/ai-import-inventory-planning)** - forecasting, simulation, nine benchmark policies, and MaskablePPO for weekly import decisions under uncertainty; approximately 20% higher simulated net profitability than the initial baseline.
 - **[Foodathon Personalization Engine](https://github.com/dermencix/foodathon-personalization-engine)** - hackathon-winning app-open intervention engine that generated more than 370K personalized decisions and simulated approximately 25K additional monthly orders.
 - **[Foundry OCR Alloy Calculator](https://github.com/dermencix/foundry-ocr-alloy-calculator)** - shop-floor desktop application that reads spectrometer results and calculates alloy additions, reducing manual calculation time by approximately 60%.
